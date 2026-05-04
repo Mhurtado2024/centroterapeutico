@@ -1,0 +1,61 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages (se restauran con dotnet restore)
+*.nupkg
+**/packages/
+!**/packages/build/
+nuget.config
+
+# Herramientas de desarrollo local (no van al deploy)
+QueryTool/
+
+# Archivos de publicación
+**/publish/
+**/publish2/
+**/publish_test/
+**/PublishProfiles/
+
+# Logs y diagnóstico
+*.log
+*.tlh
+*.tmp
+*.temp
+
+# Archivos de base de datos locales
+*.mdf
+*.ldf
+*.ndf
+
+# Scripts SQL (contienen estructura/datos sensibles de BD)
+*.sql
+
+# Archivos de configuración con datos sensibles (conexiones, secrets)
+appsettings.json
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Documentación de referencia interna (no necesaria en el repo)
+InformacionDetallada/
+
+# Binarios compilados
+*.exe
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
